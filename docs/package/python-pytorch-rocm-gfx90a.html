@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>python-pytorch-rocm-gfx90a · AUR Report Card</title>
+<meta name="description" content="pkglint grade C for aur/python-pytorch-rocm-gfx90a: 6 finding(s) from static analysis.">
+
+<link rel="stylesheet" href="../design/design.css?v=c15c7541">
+<link rel="stylesheet" href="../assets/site.css?v=c15c7541">
+
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/atom+xml" title="pkglint: new security findings" href="../feed.xml">
+
+<link rel="canonical" href="https://jamison.lahman.dev/pkglint/package/python-pytorch-rocm-gfx90a.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AUR Report Card">
+<meta property="og:title" content="python-pytorch-rocm-gfx90a · AUR Report Card">
+<meta property="og:description" content="pkglint grade C for aur/python-pytorch-rocm-gfx90a: 6 finding(s) from static analysis.">
+<meta property="og:url" content="https://jamison.lahman.dev/pkglint/package/python-pytorch-rocm-gfx90a.html">
+<meta property="og:image" content="https://jamison.lahman.dev/pkglint/assets/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The AUR Report Card masthead over pkglint&#39;s grade ramp: A for no warnings through F for any critical finding.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="The AUR Report Card masthead over pkglint&#39;s grade ramp: A for no warnings through F for any critical finding.">
+
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div>
+    <a class="mark" href="../index.html"><b>pkglint</b><span>AUR report card</span></a>
+    <nav>
+      <a href="../rules/index.html">Rules</a>
+      <a href="../results.json">JSON</a>
+      <a href="../feed.xml" title="Packages whose latest change introduced a security finding">Feed</a>
+      <a href="https://github.com/jmelahman/pkglint">Source</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="row">
+  <div class="tag">Package</div>
+  <div>
+    <div class="pkghead">
+      <div class="stamp stamp-C" title="grade C">C</div>
+      <div>
+        <p class="eyebrow"><a href="../index.html">AUR report card</a></p>
+        <h1>python-pytorch-rocm-gfx90a</h1>
+        
+        <p class="facts">
+          <span class="repo repo-aur">aur</span>
+          <b>2.15.0-3</b>
+          
+          <span>maintained by lucas007</span>
+          
+          <span>0 votes</span>
+          <a href="https://aur.archlinux.org/pkgbase/python-pytorch-rocm-gfx90a">AUR page</a>
+          
+          <a href="../badge/python-pytorch-rocm-gfx90a.svg">README badge</a>
+        </p>
+        <p>AMD prebuilt PyTorch 2.15.0 &#43; ROCm 10.2 with gfx90a (MI210) kernels</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="row">
+  <div class="tag">Findings<small>n = 6</small></div>
+  <div>
+  
+    
+    <p class="file">PKGBUILD</p>
+    <div class="findings">
+      
+      <div class="finding sev-warn">
+        <div class="loc">line 78</div>
+        <div class="rid"><a href="../rules/PB932.html">PB932</a></div>
+        <div class="msg"><span class="sev warn">warn</span>
+          source &#34;torch-2.15.0&#43;rocm10.2.0-cp314-cp314-linux_x86_64.whl&#34; is a pre-built wheel; the Python package guidelines require building from the sdist so the code compiled is the code reviewed
+          </div>
+      </div>
+      
+      <div class="finding sev-warn">
+        <div class="loc">line 79</div>
+        <div class="rid"><a href="../rules/PB932.html">PB932</a></div>
+        <div class="msg"><span class="sev warn">warn</span>
+          source &#34;amd_torch_device_gfx90a-2.15.0&#43;rocm10.2.0-cp314-cp314-linux_x86_64.whl&#34; is a pre-built wheel; the Python package guidelines require building from the sdist so the code compiled is the code reviewed
+          </div>
+      </div>
+      
+      <div class="finding sev-warn">
+        <div class="loc">line 80</div>
+        <div class="rid"><a href="../rules/PB932.html">PB932</a></div>
+        <div class="msg"><span class="sev warn">warn</span>
+          source &#34;torchvision-0.29.2&#43;rocm10.2.0-py3-none-linux_x86_64.whl&#34; is a pre-built wheel; the Python package guidelines require building from the sdist so the code compiled is the code reviewed
+          </div>
+      </div>
+      
+      <div class="finding sev-warn">
+        <div class="loc">line 81</div>
+        <div class="rid"><a href="../rules/PB932.html">PB932</a></div>
+        <div class="msg"><span class="sev warn">warn</span>
+          source &#34;amd_torchvision_device_gfx90a-0.29.2&#43;rocm10.2.0-py3-none-linux_x86_64.whl&#34; is a pre-built wheel; the Python package guidelines require building from the sdist so the code compiled is the code reviewed
+          </div>
+      </div>
+      
+      <div class="finding sev-warn">
+        <div class="loc">line 82</div>
+        <div class="rid"><a href="../rules/PB932.html">PB932</a></div>
+        <div class="msg"><span class="sev warn">warn</span>
+          source &#34;torchaudio-2.11.1&#43;rocm10.2.0-py3-none-linux_x86_64.whl&#34; is a pre-built wheel; the Python package guidelines require building from the sdist so the code compiled is the code reviewed
+          </div>
+      </div>
+      
+      <div class="finding sev-warn">
+        <div class="loc">line 83</div>
+        <div class="rid"><a href="../rules/PB932.html">PB932</a></div>
+        <div class="msg"><span class="sev warn">warn</span>
+          source &#34;triton-3.9.0&#43;git0a6e13e6.rocm10.2.0-cp314-cp314-linux_x86_64.whl&#34; is a pre-built wheel; the Python package guidelines require building from the sdist so the code compiled is the code reviewed
+          </div>
+      </div>
+      
+    </div>
+    
+  
+  </div>
+</section>
+
+</main>
+</body>
+</html>
